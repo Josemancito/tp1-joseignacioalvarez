@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #111827, #1e3a8a);
+    color: white;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 0;
+    text-align: center;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 5px;
+}
+
+.subtitulo {
+    color: #d1d5db;
+    margin-bottom: 25px;
+}
+
+.panel {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color: rgba(255, 255, 255, 0.12);
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.panel p {
+    font-size: 20px;
+    margin: 0;
+}
+
+.botones {
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 10px;
+    background-color: #facc15;
+    color: #111827;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #fde047;
+    transform: scale(1.05);
+}
+
+.zona-juego {
+    position: relative;
+    height: 400px;
+    background-color: #0f172a;
+    border: 3px solid #38bdf8;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.mensaje {
+    margin-top: 170px;
+    color: #cbd5e1;
+    font-size: 20px;
+}
+
+.globo {
+    position: absolute;
+    width: 60px;
+    height: 75px;
+    background: radial-gradient(circle at 30% 30%, #fca5a5, #dc2626);
+    border-radius: 50% 50% 45% 45%;
+    cursor: pointer;
+    animation: aparecer 0.2s ease-in-out;
+}
+
+.globo::after {
+    content: "";
+    position: absolute;
+    bottom: -12px;
+    left: 25px;
+    width: 10px;
+    height: 14px;
+    background-color: #991b1b;
+    clip-path: polygon(50% 100%, 0 0, 100% 0);
+}
+
+@keyframes aparecer {
+    from {
+        transform: scale(0);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+.estadisticas {
+    background-color: rgba(255, 255, 255, 0.12);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    color: #111827;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #d1d5db;
+}
+
+th {
+    background-color: #38bdf8;
+}

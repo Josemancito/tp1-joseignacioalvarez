@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Globos Explosivos - Eventos Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="contenedor">
+        <h1>Globos Explosivos</h1>
+        <p class="subtitulo">Detectá eventos, acumulá puntos y guardá estadísticas.</p>
+
+        <section class="panel">
+            <p>Puntaje actual: <span id="puntaje">0</span></p>
+            <p>Tiempo restante: <span id="tiempo">30</span>s</p>
+        </section>
+
+        <section class="botones">
+            <button id="btnIniciar">Iniciar partida</button>
+            <button id="btnReiniciarEventos">Reiniciar eventos guardados</button>
+        </section>
+
+        <section id="zonaJuego" class="zona-juego">
+            <p class="mensaje">Presioná "Iniciar partida" para comenzar.</p>
+        </section>
+
+        <section class="estadisticas">
+            <h2>Eventos guardados en LocalStorage</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Evento</th>
+                        <th>Cantidad</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaEventos"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
